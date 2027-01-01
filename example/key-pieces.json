@@ -1,0 +1,98 @@
+[
+  {
+    "name": "White T-shirt",
+    "type": [
+      "t-shirt"
+    ],
+    "colors": [
+      "white"
+    ],
+    "fit": [
+      "boxy",
+      "regular"
+    ],
+    "material": [],
+    "count": 2,
+    "max_price": 70,
+    "why": "The base of most days"
+  },
+  {
+    "name": "Dark straight jeans",
+    "type": [
+      "jeans"
+    ],
+    "colors": [
+      "navy",
+      "blue",
+      "black"
+    ],
+    "fit": [
+      "straight"
+    ],
+    "material": [],
+    "count": 1,
+    "max_price": 70,
+    "why": "Not skinny, works at the office"
+  },
+  {
+    "name": "Wide brown trousers",
+    "type": [
+      "pants",
+      "trousers"
+    ],
+    "colors": [
+      "brown"
+    ],
+    "fit": [
+      "wide",
+      "relaxed"
+    ],
+    "material": [],
+    "count": 1,
+    "max_price": 70,
+    "why": "Warm color, a change from jeans"
+  },
+  {
+    "name": "Short jacket",
+    "type": [
+      "jacket"
+    ],
+    "colors": [
+      "brown",
+      "olive"
+    ],
+    "fit": [],
+    "material": [],
+    "count": 1,
+    "max_price": 180,
+    "why": "Sam likes a short jacket over a T-shirt"
+  },
+  {
+    "name": "Plain white sneakers",
+    "type": [
+      "sneakers"
+    ],
+    "colors": [
+      "white"
+    ],
+    "fit": [],
+    "material": [],
+    "count": 1,
+    "max_price": 130,
+    "why": "Plain white sneakers in 5 of 10 example photos"
+  },
+  {
+    "name": "Brown boots",
+    "type": [
+      "boots"
+    ],
+    "colors": [
+      "brown"
+    ],
+    "fit": [],
+    "material": [],
+    "count": 1,
+    "max_price": 130,
+    "why": "For walking, fits the rugged side"
+  }
+]

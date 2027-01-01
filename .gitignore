@@ -1,0 +1,12 @@
+# Keep your personal files out of git
+me/*
+!me/README.md
+!me/examples/
+me/examples/*
+!me/examples/.gitkeep
+!me/shopping/
+me/shopping/*
+!me/shopping/.gitkeep
+__pycache__/
+.DS_Store
+.claude/settings.local.json

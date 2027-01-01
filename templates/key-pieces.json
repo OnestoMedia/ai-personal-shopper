@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Plain white leather sneakers",
+    "type": ["sneakers"],
+    "colors": ["white"],
+    "fit": [],
+    "material": ["leather"],
+    "count": 1,
+    "max_price": 150,
+    "why": "White sneakers in 5 of 11 example photos"
+  }
+]

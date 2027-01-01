@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "name": "White boxy T-shirt",
+    "type": "t-shirt",
+    "color": "white",
+    "fit": "boxy"
+  },
+  {
+    "id": 2,
+    "name": "White T-shirt",
+    "type": "t-shirt",
+    "color": "white",
+    "fit": "regular"
+  },
+  {
+    "id": 3,
+    "name": "Navy sweatshirt",
+    "type": "sweater",
+    "color": "navy",
+    "fit": "regular"
+  },
+  {
+    "id": 4,
+    "name": "Dark blue jeans",
+    "type": "jeans",
+    "color": "navy",
+    "fit": "straight"
+  },
+  {
+    "id": 5,
+    "name": "Light blue jeans",
+    "type": "jeans",
+    "color": "light-blue",
+    "fit": "straight"
+  },
+  {
+    "id": 6,
+    "name": "Olive field jacket",
+    "type": "jacket",
+    "color": "olive",
+    "fit": "regular"
+  },
+  {
+    "id": 7,
+    "name": "Gray running shoes",
+    "type": "sneakers",
+    "color": "gray"
+  },
+  {
+    "id": 8,
+    "name": "Striped shirt",
+    "type": "shirt",
+    "color": "white",
+    "fit": "relaxed"
+  },
+  {
+    "id": 9,
+    "name": "Beige chinos",
+    "type": "pants",
+    "color": "beige",
+    "fit": "regular"
+  },
+  {
+    "id": 10,
+    "name": "Black loafers",
+    "type": "shoes",
+    "color": "black"
+  }
+]
